@@ -1,5 +1,10 @@
 {
-  "cSpell.words": ["transformative"],
+  "cSpell.words": [
+    "dotenv",
+    "genai",
+    "generativeai",
+    "transformative"
+  ],
   "python.envFile": "${workspaceFolder}/.env",
   "python.testing.unittestArgs": ["-v", "-s", "./tests", "-p", "test_*.py"],
   "python.testing.pytestEnabled": false,
