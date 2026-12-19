@@ -6,6 +6,6 @@
   "python.testing.unittestArgs": ["-v", "-s", "./tests", "-p", "test_*.py"],
   "python.testing.pytestEnabled": false,
   "python.testing.unittestEnabled": true,
-  "terminal.integrated.cwd": "${workspaceFolder}
+  "terminal.integrated.cwd": "${workspaceFolder},
   "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe"
 }
